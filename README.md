@@ -9,10 +9,19 @@ I'm a Computer Science student at VIZJA University in Warsaw, specialising in Ar
 - **Windows & IT Support:** Windows 10/11 fundamentals, processes, services, Task Manager, Event Viewer, troubleshooting
 - **Networking:** IPv4, DHCP, DNS, default gateway, ICMP/ping, TCP port checks, HTTP/HTTPS basics
 - **Scripting & Programming:** PowerShell (basic diagnostics scripting), Java (Intermediate), Python (Basic), HTML/CSS (Basic)
-- **Databases & Tools:** SQL, SQLite (Basic), Git/GitHub, Visual Studio Code, IntelliJ IDEA
+- **Web & Databases:** Flask (project use), SQL, SQLite (Basic)
+- **Tools:** Git/GitHub, Visual Studio Code, IntelliJ IDEA
 - **Currently learning:** Docker, Docker Compose, manual software testing and web application security
 
 ## Featured Projects
+
+### ServiceDesk — Help Desk Ticketing System
+A Flask and SQLite web application for managing internal IT support requests.
+- Create, edit and permanently delete support tickets, with a confirmation step for deletion.
+- Dashboard with ticket counts, status workflow, priority/category filters and search.
+- Ticket detail pages with requester information and activity comments.
+- Uses SQLite persistence, input validation, parameterised SQL queries and automated tests.
+- Responsive HTML/CSS interface; includes setup instructions and documented limitations.
 
 ### [Windows IT Support Diagnostics Toolkit](https://github.com/Kaan79/windows-it-support-diagnostics)
 A PowerShell-based, read-only toolkit for collecting Windows and network diagnostics.
