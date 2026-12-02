@@ -11,9 +11,27 @@ I'm a Computer Science student at VIZJA University in Warsaw, specialising in Ar
 - **Scripting & Programming:** PowerShell (basic diagnostics scripting), Java (Intermediate), Python (Basic), HTML/CSS (Basic)
 - **Web & Databases:** Flask (project use), SQL, SQLite (Basic)
 - **Tools:** Git/GitHub, Visual Studio Code, IntelliJ IDEA
-- **Currently learning:** Docker, Docker Compose, manual software testing and web application security
+- **Currently learning:** Docker, Docker Compose, manual software testing, web application security, Windows user and access management, and AI application integration
 
 ## Featured Projects
+
+### SupportOps — AI-Assisted IT Operations Platform
+**IN PROGRESS | Python, Flask, PowerShell, SQLite, AI integration**
+
+I'm currently planning and building SupportOps as a portfolio project that brings together IT support workflows, endpoint diagnostics and AI-assisted troubleshooting.
+
+**Current development focus**
+- Building a PowerShell audit module to collect Windows system, local account, local administrator group and folder-permission information.
+- Designing a JSON-based reporting workflow to pass diagnostic results to a Python/Flask backend.
+- Planning the integration of endpoint reports with help desk tickets.
+
+**Planned capabilities**
+- AI-assisted ticket categorisation, summarisation and priority suggestions.
+- A technical knowledge base with retrieval-augmented generation (RAG).
+- AI-generated troubleshooting suggestions grounded in diagnostic results and knowledge-base sources.
+- Incident trends and reporting.
+
+The AI and platform features above are planned development goals, not completed features. The project will be expanded and documented incrementally.
 
 ### ServiceDesk — Help Desk Ticketing System
 A Flask and SQLite web application for managing internal IT support requests.
