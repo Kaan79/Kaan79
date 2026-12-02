@@ -1,62 +1,53 @@
 # Kaan Uysal
 
-**Computer Science Student | Junior IT Support & Application Support**
+**Computer Science Student | IT Support & Systems | AI Applications**
 
-I'm a Computer Science student at VIZJA University in Warsaw, specialising in Artificial Intelligence and Data Science. I'm building practical skills in Windows troubleshooting, PowerShell diagnostics, networking fundamentals and application support. I'm interested in entry-level opportunities in IT Support, Technical Support and Application Support.
+I'm a Computer Science student at VIZJA University in Warsaw, specialising in Artificial Intelligence and Data Science. I build practical projects around Windows endpoint diagnostics, IT support workflows, application development and AI-assisted troubleshooting. I'm interested in internships and junior opportunities in IT Support, IT Systems, Application Support and AI-enabled technical support.
 
 ## Technical Skills
 
-- **Windows & IT Support:** Windows 10/11 fundamentals, processes, services, Task Manager, Event Viewer, troubleshooting
-- **Networking:** IPv4, DHCP, DNS, default gateway, ICMP/ping, TCP port checks, HTTP/HTTPS basics
-- **Scripting & Programming:** PowerShell (basic diagnostics scripting), Java (Intermediate), Python (Basic), HTML/CSS (Basic)
-- **Web & Databases:** Flask (project use), SQL, SQLite (Basic)
-- **Tools:** Git/GitHub, Visual Studio Code, IntelliJ IDEA
-- **Currently learning:** Docker, Docker Compose, manual software testing, web application security, Windows user and access management, and AI application integration
+- **Windows & IT Support:** Windows 10/11, processes, services, Task Manager, Event Viewer, local accounts, local groups, NTFS permissions, troubleshooting
+- **Networking:** IPv4, DHCP, DNS, default gateway, ICMP/ping, TCP connectivity and port checks, HTTP/HTTPS fundamentals
+- **Scripting & Programming:** PowerShell (diagnostic scripting), Python (basic), Java (intermediate), HTML/CSS (basic)
+- **Backend & Data:** Flask, REST APIs, JSON, SQL, SQLite
+- **AI Application Concepts:** Rule-based ticket classification, keyword-based knowledge retrieval, optional LLM-compatible API integration with explicit opt-in
+- **Tools:** Git/GitHub, VS Code, IntelliJ IDEA
+- **Currently developing:** SupportOps; learning Docker, automated testing, ML/LLM application patterns and web application security
 
 ## Featured Projects
 
-### SupportOps — AI-Assisted IT Operations Platform
-**IN PROGRESS | Python, Flask, PowerShell, SQLite, AI integration**
+### SupportOps — IT Operations & AI-Assisted Support Platform
+**WORKING LOCAL PROTOTYPE | Python, Flask, SQLite, PowerShell**
 
-I'm currently planning and building SupportOps as a portfolio project that brings together IT support workflows, endpoint diagnostics and AI-assisted troubleshooting.
+Built and locally ran a full-stack IT operations prototype that brings endpoint auditing, service desk workflows, reporting and AI-assisted ticket analysis into one application.
 
-**Current development focus**
-- Building a PowerShell audit module to collect Windows system, local account, local administrator group and folder-permission information.
-- Designing a JSON-based reporting workflow to pass diagnostic results to a Python/Flask backend.
-- Planning the integration of endpoint reports with help desk tickets.
+**Implemented features**
+- Flask dashboard with ticket totals, status and priority metrics, recent tickets and workload breakdown.
+- Ticket workflow with create, search, filter, status/priority updates, comments and deletion confirmation; SQLite persistence.
+- Read-only PowerShell endpoint/access audit collecting Windows and device details, local users, local Administrators membership and folder ACL permissions.
+- Timestamped JSON audit reports, audit history, report detail views and Flask API endpoints.
+- Local ticket analysis baseline that suggests category, priority, summary, diagnostic steps and a user reply.
+- Local knowledge-base retrieval using ticket keywords and matching support articles.
 
-**Planned capabilities**
-- AI-assisted ticket categorisation, summarisation and priority suggestions.
-- A technical knowledge base with retrieval-augmented generation (RAG).
-- AI-generated troubleshooting suggestions grounded in diagnostic results and knowledge-base sources.
-- Incident trends and reporting.
-
-The AI and platform features above are planned development goals, not completed features. The project will be expanded and documented incrementally.
-
-### ServiceDesk — Help Desk Ticketing System
-A Flask and SQLite web application for managing internal IT support requests.
-- Create, edit and permanently delete support tickets, with a confirmation step for deletion.
-- Dashboard with ticket counts, status workflow, priority/category filters and search.
-- Ticket detail pages with requester information and activity comments.
-- Uses SQLite persistence, input validation, parameterised SQL queries and automated tests.
-- Responsive HTML/CSS interface; includes setup instructions and documented limitations.
+**AI configuration and limitations**
+- The default analysis is a transparent rules-based baseline with keyword retrieval; it is not a trained machine-learning model or embedding-based RAG system.
+- An optional OpenAI-compatible chat-completions provider can be configured. External ticket-text transfer is disabled by default and requires explicit opt-in; basic redaction and human review are included.
+- The prototype is intended for local learning and demonstration, not production deployment. Authentication/RBAC and production hardening remain future work.
 
 ### [Windows IT Support Diagnostics Toolkit](https://github.com/Kaan79/windows-it-support-diagnostics)
-A PowerShell-based, read-only toolkit for collecting Windows and network diagnostics.
+A read-only PowerShell toolkit for collecting Windows and network diagnostics.
 - Collects operating system, uptime, active network adapter, IPv4, gateway and DNS details.
 - Tests gateway/public IP reachability, DNS resolution and TCP connectivity to port 443.
-- Checks selected Windows services and recent Service Control Manager errors/warnings.
-- Generates a timestamped TXT diagnostic report.
+- Checks selected Windows services and recent Service Control Manager events.
+- Generates timestamped text reports.
 
 ### [Java Client-Server Chat Application](https://github.com/Kaan79/java-client-server-chat)
-A console chat application built with Java TCP sockets.
-- Implements client-server messaging and separate threads for handling client connections.
+A Java console chat application using TCP sockets and multithreading.
+- Supports multiple client connections with separate client-handler threads.
 - Includes nickname-based messaging and a `/quit` command.
 
 ### Blog Web Application — Team Academic Project
-Contributed to a database-driven blog platform with user and administrator panels.
-- Worked with SQLite-backed features; the project included post submission and article-view tracking.
-- Collaborated with team members on the application structure.
+Contributed to a SQLite-backed blog platform with user and administrator panels, post submission and article-view tracking.
 
 ## Education
 
@@ -68,11 +59,13 @@ October 2024 – Present
 Associate Degree in Civil Defense and Firefighting  
 September 2022 – June 2024
 
-## Languages
+## Languages & Additional
 
 - Turkish — Native
 - English — C1
 - Polish — A1 (currently learning)
+- Training: First Aid, KBRN, Search & Rescue, rope techniques
+- Driving licences: B, A2
 
 ## Contact
 
